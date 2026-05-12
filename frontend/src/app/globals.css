@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@plugin "tailwindcss-animate";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+
+  --color-warroom-bg: #09090b;
+  --color-warroom-card: #18181b;
+  --color-warroom-border: #27272a;
+  --color-warroom-neon: #3b82f6;
+  --color-warroom-neon-glow: rgba(59, 130, 246, 0.5);
+  --color-warroom-accent: #06b6d4;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+}
+
+:root {
+  --background: #09090b;
+  --foreground: #ededed;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
